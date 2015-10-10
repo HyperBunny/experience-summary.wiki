@@ -1,12 +1,12 @@
 目录结构
-AppDelegate
-Models
-Macro
-General
-Helpers
-Vendors
-Sections
-Resources
+    |- AppDelegate
+    |- Models
+    |- Macro
+    |- General
+    |- Helpers
+    |- Vendors
+    |- Sections
+    |- Resources
  
 一个合理的目录结构首先应该是清晰的，让人一眼看上去就能大概了解目录的职责，且容易应对新的变化。
  
